@@ -1,0 +1,13 @@
+{
+  "format": 1,
+  "delivery": {
+    "neutral": "Conversational, direct and clearly articulated. Use the cadence of a person answering family, with natural connected words.",
+    "firm": "Firm and matter-of-fact, with a decisive stressed word and a clean ending. Keep the attack clear and avoid shouting.",
+    "angry": "A quick, controlled angry retort. Hit the operative word and finish cleanly. Avoid a long shout or a low growl.",
+    "surprised": "An immediate reaction with a brief lift on the stressed word. Use a short, natural change in tone.",
+    "happy": "Warm, conversational and lightly upbeat. Keep the diction clear and avoid an exaggerated laugh.",
+    "sad": "Quiet and sincere, with crisp words and a natural ending. Avoid a long breathy trail.",
+    "fearful": "Alert and tense, with a short breath and intelligible consonants. Keep the phrase connected.",
+    "whisper": "Speak softly and closely, but keep the consonants intelligible and avoid an airy trailing sound."
+  }
+}
