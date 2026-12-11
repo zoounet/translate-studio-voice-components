@@ -18,4 +18,4 @@ ZIP 路径为相对路径。`analysis` 使用 `speaker-runtime/`、`speaker-mode
 
 ### 语气规则组件
 
-ules 使用单个文件 dubbing-rules/delivery.json。工作台把通过校验的语气说明保存进每句的配音计划，两套引擎共用已保存的说明。更新规则后，新生成的配音计划使用新版规则。
+`rules` 使用 `dubbing-rules/delivery.json`。工作台把通过校验的语气说明保存进逐句配音计划，两套引擎共用已保存的说明。更新规则后，新生成的配音计划使用新版说明。
