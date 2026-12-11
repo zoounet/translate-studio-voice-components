@@ -1,0 +1,24 @@
+{
+  "format": 1,
+  "sourceLanguage": "zh",
+  "sharedRules": {
+    "preserveOriginalFrameClock": true,
+    "preserveOriginalChineseCaptions": true,
+    "preserveOnScreenCharacterIntroductions": true,
+    "preserveNarratorLabels": true,
+    "alignEachTargetCueToTheSourceCaption": true,
+    "preserveCaptionGaps": true,
+    "applyDeliveryToEachLine": true,
+    "useUpperAgeWhenAConfirmedRangeIsGiven": true,
+    "preferApprovedManualEdits": true,
+    "inferUnknownAgesFromUnsupportedClues": false
+  },
+  "stableLanguageRouting": {
+    "en": "cosyvoice3",
+    "ja": "cosyvoice3",
+    "ko": "cosyvoice3",
+    "fr": "cosyvoice3",
+    "vi": "voxcpm2",
+    "th": "voxcpm2"
+  }
+}
